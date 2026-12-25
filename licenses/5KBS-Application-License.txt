@@ -1,0 +1,64 @@
+5KBS Application License
+Version 1.0
+
+Copyright (c) 2026 5KBS. Developed by Tada Bami.
+
+1. Scope and acceptance
+This license covers the proprietary application, its accompanying 5KBS
+components, documentation and updates supplied under this license (the
+"Application"). By installing or using the Application, you agree to these
+terms. If you do not agree, do not install or use it. If you act for an
+organization, you must have authority to accept these terms on its behalf.
+
+2. Permission to use
+5KBS grants you a limited, non-exclusive license to install and use authorized
+copies of the Application for your own personal or internal business use.
+If 5KBS offers your edition free of charge, no license fee is due. For paid
+editions, your order or subscription specifies the applicable price, term,
+user and device limits. Your permission depends on payment of the agreed
+fees and compliance with those limits. A donation is voluntary and does not
+purchase a license. You may make reasonable backup copies for your own use.
+
+3. Ownership and restrictions
+The Application is proprietary, closed-source software. 5KBS retains its
+rights in the Application. No source code rights are granted. Unless 5KBS
+authorizes you in writing or applicable law permits it, you may not publish,
+redistribute, sell, rent, sublicense, modify, reverse engineer, decompile or
+disassemble the Application, circumvent license controls, or remove ownership
+notices. Rights not expressly granted are reserved.
+
+4. Your data and use
+You retain your rights in your own files and content. Use the Application
+only with systems, accounts and content you are authorized to access. You
+are responsible for obtaining necessary permissions and maintaining backups
+before operations that may change, transfer or delete data.
+
+5. Third-party components
+Separate licenses govern third-party software, fonts, media and other
+materials identified in the accompanying notices. Those licenses control
+for those components. Nothing here limits rights to use, modify, replace,
+debug or redistribute them, or to obtain their source under those licenses.
+
+6. Disclaimer of warranties
+TO THE EXTENT PERMITTED BY LAW, 5KBS PROVIDES THE APPLICATION "AS IS" AND
+"AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+5KBS DOES NOT WARRANT UNINTERRUPTED, ERROR-FREE OR SECURE OPERATION OR THAT
+THE APPLICATION WILL MEET YOUR REQUIREMENTS.
+
+7. Limitation of liability
+TO THE EXTENT PERMITTED BY LAW, 5KBS, ITS DEVELOPERS AND SUPPLIERS WILL NOT
+BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR
+LOSS OF DATA, PROFITS, REVENUE OR BUSINESS ARISING FROM USE OF OR INABILITY
+TO USE THE APPLICATION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH LOSS.
+
+8. Duration and mandatory rights
+This license lasts for the agreed term or, if none is specified, until
+terminated. You may terminate it by ceasing use and deleting your copies.
+5KBS may terminate it for a material breach that remains uncorrected after
+reasonable notice. When your permission ends, stop using the Application
+and remove your copies, subject to any legal retention requirements.
+Nothing in these terms excludes liability, statutory warranties, consumer
+rights, remedies or exceptions that applicable law does not allow the
+parties to exclude. If any provision is unenforceable, the remainder
+continues to apply.

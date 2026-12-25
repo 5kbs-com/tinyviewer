@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="tinyviewer-title tinyviewer-desc">
+  <title id="tinyviewer-title">TinyViewer</title>
+  <desc id="tinyviewer-desc">A curved white double-headed arrow framed by two soft window corners on an orchid purple app icon.</desc>
+  <defs>
+    <linearGradient id="tinyviewer-purple" x1="48" y1="32" x2="464" y2="496" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C25CEC"/>
+      <stop offset=".5" stop-color="#A638DC"/>
+      <stop offset="1" stop-color="#8E27BE"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="100" fill="url(#tinyviewer-purple)"/>
+  <path d="M232 112H152Q112 112 112 152V202M280 400H360Q400 400 400 360V310" fill="none" stroke="#F4DFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+  <path d="M73 294
+    L166 215
+    C173 210 179 214 177 223
+    L175 244
+    C174 250 174 252 181 254
+    C210 263 310 243 329 223
+    C333 220 332 218 331 214
+    L323 189
+    C318 177 325 172 335 177
+    L437 228
+    C447 234 444 241 438 247
+    L349 325
+    C340 332 335 327 337 318
+    L340 293
+    C342 285 327 282 313 283
+    C268 283 201 303 184 317
+    C178 322 180 323 181 328
+    L188 351
+    C192 362 185 366 176 361
+    L76 312
+    C67 308 67 301 73 294Z" fill="#FFFCFF"/>
+</svg>

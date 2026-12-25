@@ -1,0 +1,28 @@
+# TinyViewer
+
+> Show a trusted helper your Windows desktop. You approve each connection, decide whether to share files or the clipboard, and can end the session at any time.
+
+The download page lists the official Windows packages. Release notes describe changes by version.
+
+## Pages
+
+- [Home](https://tinyviewer.kio.run/)
+- [User guide](https://tinyviewer.kio.run/guide/)
+- [Download](https://tinyviewer.kio.run/download/)
+- [Release notes 0.2.3](https://tinyviewer.kio.run/releases/0.2.3/)
+- [Privacy policy](https://tinyviewer.kio.run/privacy/)
+- [Terms of use](https://tinyviewer.kio.run/terms/)
+- [Licenses](https://tinyviewer.kio.run/licenses/)
+- [Trang chủ](https://tinyviewer.kio.run/vi/)
+- [Hướng dẫn](https://tinyviewer.kio.run/vi/guide/)
+- [Tải xuống](https://tinyviewer.kio.run/vi/download/)
+- [Ghi chú phát hành 0.2.3](https://tinyviewer.kio.run/vi/releases/0.2.3/)
+- [Quyền riêng tư](https://tinyviewer.kio.run/vi/privacy/)
+- [Điều khoản](https://tinyviewer.kio.run/vi/terms/)
+- [Giấy phép](https://tinyviewer.kio.run/vi/licenses/)
+
+## Resources
+
+- [Site map](https://tinyviewer.kio.run/sitemap.xml)
+- [TinyViewer page lookup](https://tinyviewer.kio.run/skills/tinyviewer-pages/SKILL.md)
+- [5KBS](https://www.5kbs.com/)
